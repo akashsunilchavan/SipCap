@@ -1,19 +1,6 @@
 import React, { useState, useEffect } from "react";
 import "animate.css";
-import AutoCount from "@/components/AutoCount";
 
-import {
-  ArrowRight,
-  Phone,
-  Mail,
-  MapPin,
-  Menu,
-  X,
-  Star,
-  TrendingUp,
-  Shield,
-  Users,
-} from "lucide-react";
 import { Target, Search, Gem } from "lucide-react";
 
 export default function FinancialLandingPageWithBg() {
@@ -70,8 +57,6 @@ export default function FinancialLandingPageWithBg() {
   return (
     <>
       <div className="relative min-h-screen overflow-hidden bg-gradient-to-br from-gray-900 via-gray-800 to-gray-700">
-       
-
         <div
           className="absolute inset-0 bg-center bg-no-repeat bg-cover opacity-20"
           style={{ backgroundImage: "url('/about_1.jpg')" }}
@@ -109,7 +94,6 @@ export default function FinancialLandingPageWithBg() {
           </div>
         </div>
       </div>
-
       <div
         className="flex flex-col items-start gap-6 px-4 py-8 bg-white md:gap-10 md:px-8 md:py-12 lg:px-12 lg:flex-row"
         data-aos="fade-up"
@@ -193,153 +177,150 @@ export default function FinancialLandingPageWithBg() {
     </div> */}
         </div>
       </div>
+      <section className="py-20 bg-white">
+        <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16 text-center md:text-left">
+          {/* OUR MISSION */}
+          <div className="flex flex-col md:flex-row items-center gap-6">
+            <div className="flex justify-center md:justify-start">
+              <img
+                src="mission.png"
+                alt="Our Mission"
+                className="w-24 h-24 object-contain"
+              />
+            </div>
+            <div>
+              <h3 className="text-2xl font-bold text-gray-800 mb-3">
+                OUR MISSION
+              </h3>
+              <p className="text-gray-600 text-lg leading-relaxed max-w-md">
+                To cultivate, manufacture, process and serve best in class food
+                retaining freshness and hygiene, fit for daily consumption.
+              </p>
+            </div>
+          </div>
 
-      <div className="flex flex-col justify-between px-4 py-8 lg:flex-row lg:px-16 lg:py-20 xl:flex-row xl:px-16 xl:py-20">
-        <div className="space-y-6 lg:w-1/2 xl:w-1/2 font-inter">
-          <h1 className="bg-gradient-to-r bg-[#F3F3F3] rounded-full py-1 w-24 px-2.5 text-sm md:text-base font-Schibsted-Grotesk text-blue-500">
-            About Us
-          </h1>
+          {/* OUR VISION */}
+          <div className="flex flex-col md:flex-row items-center gap-6">
+            <div className="flex justify-center md:justify-start">
+              <img
+                src="vision.png"
+                alt="Our Vision"
+                className="w-24 h-24 object-contain"
+              />
+            </div>
+            <div>
+              <h3 className="text-2xl font-bold text-gray-800 mb-3">
+                OUR VISION
+              </h3>
+              <p className="text-gray-600 text-lg leading-relaxed max-w-md">
+                A globally recognized food company nourishing every day routine.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section className="bg-[#f0fffa] py-20">
+        <div className="max-w-6xl mx-auto px-6 text-center">
+          <div className="mb-12">
+            <img
+              src="/leaf.png"
+              alt="Values Icon"
+              className="mx-auto w-14 h-14 mb-4"
+            />
+            <h2 className="text-3xl font-semibold text-gray-800">Values</h2>
+            <div className="w-16 h-[2px] bg-green-500 mx-auto mt-2"></div>
+          </div>
 
-          <h2
-            data-aos="fade-up"
-            className="mb-6 text-2xl font-semibold md:text-4xl lg:text-5xl xl:text-5xl font-Schibsted-Grotesk md:mb-10"
-          >
-            At Exim Trade Finance, We take pride in our values.
-          </h2>
+          {/* Values Grid */}
+          <div className="grid md:grid-cols-2 gap-16">
+            {/* Best Quality Services */}
+            <div className="flex flex-col items-center text-center">
+              <img
+                src="/images/quality.png" // ✅ Replace with your Best Quality Services PNG
+                alt="Best Quality Services"
+                className="w-20 h-20 mb-6"
+              />
+              <h3 className="text-xl font-semibold text-gray-800 mb-3">
+                Best Quality Services
+              </h3>
+              <p className="text-gray-600 leading-relaxed max-w-md">
+                When it comes to food, there must be no compromise. This is why
+                we strive to provide you with the best quality services to
+                ensure that the food stays healthy and fresh.
+              </p>
+            </div>
 
-          <p
-            data-aos="fade-up"
-            className="text-[#6D6D6D] font-Schibsted-Grotesk text-lg md:text-xl lg:text-2xl xl:text-2xl"
-          >
-            - Service, integrity and excellence.
+            {/* Vast Experience in Food Trading */}
+            <div className="flex flex-col items-center text-center">
+              <img
+                src="/images/experience.png" // ✅ Replace with your Vast Experience PNG
+                alt="Vast Experience in Food Trading"
+                className="w-20 h-20 mb-6"
+              />
+              <h3 className="text-xl font-semibold text-gray-800 mb-3">
+                Vast Experience in Food Trading
+              </h3>
+              <p className="text-gray-600 leading-relaxed max-w-md">
+                Our vast experience in the food industry is what makes us the
+                ideal choice for your food trading needs.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section className="bg-white py-20">
+        <div className="max-w-6xl mx-auto px-6 text-center">
+          <div className="mb-8">
+            <img
+              src="/leaf.png" 
+              alt="Leaf Icon"
+              className="mx-auto w-14 h-14 mb-4"
+            />
+            <h2 className="text-3xl font-semibold text-gray-800">
+              Who We Are?
+            </h2>
+            <div className="w-16 h-[2px] bg-green-500 mx-auto mt-2"></div>
+          </div>
+
+          {/* Paragraph */}
+          <p className="text-gray-600 text-lg mx-auto">
+            We are a group of young and enthusiastic individuals who have come
+            together for a single goal of being a global leader in food trading.
+            We believe that India is known for our spices and food export is key
+            to our country’s growth. Prioritizing in exporting Indian spices and
+            other food products, we are also analysts and researchers who
+            possess an up to date global food market database to help you.
           </p>
-
-          <div className="space-y-4">
-            {faqData.map((faq, index) => (
-              <div
-                key={index}
-                data-aos="fade-up"
-                className="px-4 py-4 border border-gray-200 rounded-lg"
-              >
-                <div className="flex items-center justify-between">
-                  <span className="text-blue-500 text-lg md:text-[21px] font-semibold">
-                    {faq.question}
-                  </span>
-                  <span className="text-black text-lg md:text-[21px]">-</span>
-                </div>
-                <p className="py-2 text-sm text-gray-600 md:text-base">
-                  {faq.answer}
-                </p>
-              </div>
-            ))}
-          </div>
         </div>
+      </section>
 
-        <div
-          data-aos="fade-up"
-          className="relative w-full mt-10 lg:mt-32 lg:w-[400px] lg:h-[400px] xl:w-[500px] xl:h-[500px]"
-        >
-          <img
-            src="/about_2.jpg"
-            alt="Main Image"
-            className="w-full h-auto lg:h-full rounded-xl"
-          />
-
-          <img
-            src="/about_3.png"
-            alt="Overlay Image"
-            className="absolute top-[-10%] left-[5%] lg:top-[-16%] lg:left-[-10%] w-[100px] h-[100px] lg:w-[140px] lg:h-[140px] rounded-xl border-4 border-white shadow-lg animate__animated animate__shakeY animate__infinite"
-            style={{ animationDuration: "10s" }}
-          />
-        </div>
-      </div>
-      <div className="">
-        <AutoCount />
-      </div>
-      <div className="min-h-screen px-4 py-8 md:py-16 bg-gradient-to-br">
-        <div className="flex justify-center my-3 md:-mt-10">
-          <h1
-            className="text-sm md:text-base font-semibold font-Schibsted-Grotesk bg-[#F3F3F3] text-blue-500 rounded-full px-3 py-2 md:px-4 md:py-1"
-            data-aos="fade-up"
-          >
-            WHY CHOOSE Exim Trade Finance
-          </h1>
-        </div>
-
-        {/* Cards Container */}
-        <div className="mx-auto mt-8 md:mt-16 max-w-7xl font-Schibsted-Grotesk">
-          <div className="flex flex-col items-center justify-center gap-6 md:gap-4 lg:flex-row lg:gap-6">
-            {cards.map((card) => (
-              <div
-                key={card.id}
-                className="flex items-center w-full sm:w-4/5 md:w-96"
-                data-aos="fade-up"
-              >
-                <div
-                  className={`
-              relative group cursor-pointer
-              w-full h-64 sm:h-72 md:h-80 rounded-3xl
-              ${card.bgColor} ${card.borderColor}
-              border-2 shadow-lg hover:shadow-2xl
-              transition-all duration-500 ease-out
-              hover:scale-105 hover:-translate-y-2
-              backdrop-blur-sm
-            `}
-                >
-                  <div
-                    className={`
-                absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1
-                w-16 md:w-20 h-3 rounded-full
-                bg-gradient-to-r ${card.color}
-                shadow-lg
-              `}
-                  ></div>
-
-                  <div className="flex flex-col items-center justify-center h-full p-6 text-center md:p-8 lg:p-10">
-                    <div
-                      className={`
-                  mb-6 md:mb-8 p-4 md:p-5 rounded-full
-                  bg-white shadow-md
-                  group-hover:scale-110 transition-transform duration-300
-                `}
-                    >
-                      <card.icon
-                        className={`w-8 h-8 md:w-10 md:h-10 ${card.iconColor}`}
-                      />
-                    </div>
-                    <h3
-                      className={`
-                  text-xl md:text-2xl font-bold mb-4 md:mb-6 tracking-wider
-                  bg-gradient-to-r ${card.color} bg-clip-text text-transparent
-                `}
-                    >
-                      {card.title}
-                    </h3>
-                    <p className="text-sm leading-relaxed text-gray-600 md:text-base">
-                      {card.description}
-                    </p>
-                  </div>
-
-                  <div
-                    className={`
-                absolute inset-0 rounded-3xl opacity-0 group-hover:opacity-20
-                bg-gradient-to-r ${card.color}
-                transition-opacity duration-500
-              `}
-                  ></div>
-                </div>
-              </div>
-            ))}
+      <section className="bg-white py-20 -mt-10">
+        <div className="max-w-6xl mx-auto px-6 text-center">
+          {/* Leaf Icon */}
+          <div className="mb-8">
+            <img
+              src="/leaf.png" // ✅ Replace with your leaf PNG image path
+              alt="Leaf Icon"
+              className="mx-auto w-14 h-14 mb-4"
+            />
+            <h2 className="text-3xl font-semibold text-gray-800">
+              What We Do?
+            </h2>
+            <div className="w-16 h-[2px] bg-green-500 mx-auto mt-2"></div>
           </div>
 
-          {/* Loading Indicators */}
-          <div className="flex justify-center mt-12 space-x-3 md:mt-16 md:space-x-4">
-            <div className="w-2 h-2 bg-blue-400 rounded-full md:w-3 md:h-3 animate-pulse"></div>
-            <div className="w-2 h-2 delay-200 bg-teal-400 rounded-full md:w-3 md:h-3 animate-pulse"></div>
-            <div className="w-2 h-2 rounded-full md:w-3 md:h-3 bg-cyan-400 animate-pulse delay-400"></div>
-          </div>
+          {/* Paragraph */}
+          <p className="text-gray-600 text-lg  mx-auto">
+            We provide customers with the service of spices export from India.
+            But we also understand the demand for Indian food, which is why we
+            also offer all kinds of food export from India. From helping you
+            find the right buyers to packaging your food and sending it off, our
+            complete services will ensure that you face absolutely no
+            difficulties. Be it Europe, middle-east, the Americas, or wherever
+            you want the food to be exported, we make sure that the job is done.
+          </p>
         </div>
-      </div>
+      </section>
     </>
   );
 }

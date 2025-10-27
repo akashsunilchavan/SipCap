@@ -23,7 +23,7 @@ function MyApp({ Component, pageProps }) {
       <MantineProvider>
         <Head>
           <meta charSet="utf-8" />
-          <title>Exim Trade Finance</title>
+          <title>SipCap</title>
           <link rel="icon" type="image/x-icon" href="/favicon.png" />
           <meta name="robots" content="index, follow" />
           <meta
@@ -52,11 +52,16 @@ function MyApp({ Component, pageProps }) {
             href="https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap"
             rel="stylesheet"
           ></link>
-          
-          <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet"></link>
 
-<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet"></link>
+          <link
+            href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap"
+            rel="stylesheet"
+          ></link>
 
+          <link
+            href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
+            rel="stylesheet"
+          ></link>
         </Head>
 
         {/* <Layout> */}

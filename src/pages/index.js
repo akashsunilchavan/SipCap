@@ -10,7 +10,7 @@ export default function Page() {
       <Head>
         <meta charSet="UTF-8" />
         <title>
-          EXIM Trade Finance – Expert Export & Import Finance Solutions
+          SipCap
         </title>
         <meta
           name="description"

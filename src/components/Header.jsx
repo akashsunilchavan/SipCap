@@ -74,7 +74,7 @@ function Header() {
                 rel="noopener noreferrer"
                 className="text-xs font-bold cursor-pointer sm:text-sm hover:underline"
               >
-              EXIM TRADE FINANCE SERVICES 
+                SipCap Globally
               </a>
             </div>
 
@@ -84,7 +84,7 @@ function Header() {
                 href="mailto:info@eximtradefinance.com"
                 className="text-xs font-bold cursor-pointer sm:text-sm hover:underline"
               >
-                info@eximtradefinance.com
+                info@sipcap.com
               </a>
             </div>
 
@@ -94,8 +94,7 @@ function Header() {
                 href="tel:+442045770397"
                 className="text-xs font-bold cursor-pointer sm:text-sm hover:underline" // 1(646)980-6327
               >
-               +1 (929) 563-6077  
-              
+                +1 (929) 563-6077
               </a>
             </div>
           </div>
@@ -115,13 +114,33 @@ function Header() {
           <div className="container flex items-center justify-between h-full px-4 mx-auto sm:px-6 lg:px-8">
             <a href="/" className="flex items-center">
               <img
-                src={isScrolled ? "/exim_logo.png" : "/exim_trade_logo.png"}
+                src={isScrolled ? "/SipCap-logo.png" : "/SipCap-logo.png"}
                 className={`w-auto  ${isScrolled ? "h-14" : "h-32"}`}
                 alt="Exim Trade Finance Logo"
               />
             </a>
 
             <nav className="flex items-center space-x-4 lg:space-x-6 xl:space-x-8">
+              <a
+                href="/"
+                className={`hover:text-[#1A81C5] text-base font-inter hover:font-semibold font-semibold cursor-pointer flex items-center  ${
+                  isScrolled
+                    ? "text-black hover:text-blue-400"
+                    : "text-white hover:text-blue-400"
+                }`}
+              >
+                Home
+              </a>
+              <a
+                href="/about-us"
+                className={`hover:text-[#1A81C5] text-base font-inter hover:font-semibold font-semibold cursor-pointer flex items-center  ${
+                  isScrolled
+                    ? "text-black hover:text-blue-400"
+                    : "text-white hover:text-blue-400"
+                }`}
+              >
+                About Us
+              </a>
               <div
                 className="transition-opacity duration-150 ease-in-out opacity-100"
                 onMouseEnter={handleFinanceMouseEnter}
@@ -134,7 +153,7 @@ function Header() {
                       : "text-white hover:text-blue-400"
                   }`}
                 >
-                  Finance Products
+                  Products
                   <ChevronDownIcon
                     className={`h-5 w-5 ml-1 transform transition-transform duration-300 ${
                       showFinanceProducts ? "rotate-180" : ""
@@ -295,7 +314,7 @@ function Header() {
                       : "text-white hover:text-blue-400"
                   }`}
                 >
-                  Sector
+                  Services
                   <ChevronDownIcon
                     className={`h-5 w-5 ml-1 transform transition-transform duration-300 ${
                       showSubNav ? "rotate-180" : ""
@@ -485,24 +504,24 @@ function Header() {
               </div>
 
               <a
-                href="/about-us"
+                href="/"
                 className={`hover:text-[#1A81C5] text-base font-inter hover:font-semibold font-semibold cursor-pointer flex items-center  ${
                   isScrolled
                     ? "text-black hover:text-blue-400"
                     : "text-white hover:text-blue-400"
                 }`}
               >
-                About
+                Blog
               </a>
               <a
                 href="/contact"
-                className={`hover:text-[#1A81C5] text-base font-inter hover:font-semibold font-semibold cursor-pointer flex items-center  ${
+                className={`px-6 py-2 rounded-full text-base font-inter font-semibold transition-all duration-300 shadow-md ${
                   isScrolled
-                    ? "text-black hover:text-blue-400"
-                    : "text-white hover:text-blue-400"
+                    ? "bg-blue-500 text-white hover:bg-blue-600"
+                    : "bg-[#1A81C5] text-white hover:bg-blue-600"
                 }`}
               >
-                Contact
+                Get in Touch
               </a>
             </nav>
           </div>
